@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T17:11:55.700317+00:00",
+  "updated_at": "2026-11-29T17:10:08.124955+00:00",
   "strategy": {
     "name": "TrendLock 40",
     "code": "btc_ma_trend",
@@ -11,9 +11,9 @@
   },
   "current_signal": {
     "action": "hold",
-    "price": 59495.8,
-    "ma_value": 72147.2,
-    "timestamp": "2026-11-28T12:00:00+00:00",
+    "price": 59982.7,
+    "ma_value": 71583.98,
+    "timestamp": "2026-11-29T12:00:00+00:00",
     "hold_bars": 0,
     "reason": "No position, price below MA240"
   },
