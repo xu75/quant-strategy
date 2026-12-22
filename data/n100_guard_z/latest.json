@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T21:30:13.813660+00:00",
+  "updated_at": "2026-12-22T15:59:03.571598+00:00",
   "strategy": {
     "name": "N100 Guard-Z",
     "code": "n100_guard_z",
@@ -7,18 +7,18 @@
     "symbol": "QQQ"
   },
   "current_signal": {
-    "action": "sell",
-    "price": 650.99,
-    "ma_value": 671.64,
-    "timestamp": "2026-11-27T00:00:00+00:00",
+    "action": "hold",
+    "price": 677.99,
+    "ma_value": 674.02,
+    "timestamp": "2026-12-21T00:00:00+00:00",
     "hold_bars": 0,
-    "reason": "TRUE_CASH_STRETCH",
+    "reason": "NDX_INVESTED",
     "holding": "\u7eb3\u65af\u8fbe\u514bETF\u534e\u5b89",
-    "qqq_12m": 0.047206524770002645,
-    "spy_12m": 0.07488122552076515,
+    "qqq_12m": 0.09013246325740365,
+    "spy_12m": 0.07567737132132679,
     "current_etf": "159632",
-    "current_zscore": 0.0,
-    "current_premium": 0.0
+    "current_zscore": 0.5349173021554372,
+    "current_premium": 0.0590954168409894
   },
   "position": {
     "in_position": true,
