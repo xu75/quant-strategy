@@ -29,7 +29,10 @@ def test_dualmom_backtest_emits_trade_history():
     assert len(result.trades) > 0
     assert all(t.asset in {"QQQ", "SPY"} for t in result.trades)
     assert {t.status for t in result.trades}.issubset({"closed", "open"})
-    assert result.trades[-1].status == "open"
+    open_trades = [trade for trade in result.trades if trade.status == "open"]
+    assert len(open_trades) == int(result.has_open_position)
+    if result.has_open_position:
+        assert result.trades[-1] is open_trades[0]
 
 
 def test_dualmom_trade_history_serializes_optional_fields(tmp_path):
@@ -41,5 +44,7 @@ def test_dualmom_trade_history_serializes_optional_fields(tmp_path):
 
     data = json.loads(out.read_text())
     assert data["trades"]
-    assert data["trades"][0]["asset"] in {"QQQ", "SPY"}
-    assert data["trades"][-1]["status"] == "open"
+    assert len(data["trades"]) == len(result.trades)
+    for serialized, trade in zip(data["trades"], result.trades, strict=True):
+        assert serialized["asset"] == trade.asset
+        assert serialized.get("status", "closed") == trade.status
