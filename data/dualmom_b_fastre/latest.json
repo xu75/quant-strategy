@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:11:21.778832+00:00",
+  "updated_at": "2026-12-29T16:54:21.474402+00:00",
   "strategy": {
     "name": "DualMom-B FastRe",
     "code": "dualmom_b_fastre",
@@ -8,14 +8,14 @@
   },
   "current_signal": {
     "action": "hold",
-    "price": 680.84,
-    "ma_value": 674.77,
-    "timestamp": "2026-12-24T00:00:00+00:00",
+    "price": 678.67,
+    "ma_value": 675.08,
+    "timestamp": "2026-12-28T00:00:00+00:00",
     "hold_bars": 0,
     "reason": "QQQ > SMA225, holding SPY",
     "holding": "SPY",
-    "qqq_12m": "+10.97%",
-    "spy_12m": "+8.85%"
+    "qqq_12m": "+10.62%",
+    "spy_12m": "+8.60%"
   },
   "position": {
     "in_position": true,

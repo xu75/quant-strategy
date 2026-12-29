@@ -21,20 +21,20 @@
     "warmup_bars": 960
   },
   "performance": {
-    "total_return_pct": 4111.66,
+    "total_return_pct": 4111.39,
     "realized_return_pct": 4204.57,
     "max_drawdown_pct": 65.81,
     "win_rate_pct": 42.27,
     "total_trades": 97,
     "avg_hold_bars": 294.3,
     "sharpe_ratio": 1.237,
-    "buy_hold_return_pct": 340.31,
+    "buy_hold_return_pct": 338.18,
     "buy_hold_max_drawdown_pct": 89.53,
     "has_open_position": true
   },
   "period": {
     "start": "2020-01-02T14:30:00+00:00",
-    "end": "2026-12-28T17:30:00+00:00"
+    "end": "2026-12-29T14:30:00+00:00"
   },
   "trades": [
     {
@@ -818,80 +818,80 @@
   "periods": {
     "since_launch": {
       "start": "2026-05-18T19:30:00+00:00",
-      "end": "2026-12-28T17:30:00+00:00",
+      "end": "2026-12-29T14:30:00+00:00",
       "performance": {
-        "total_return_pct": 27.61,
-        "realized_return_pct": 27.61,
+        "total_return_pct": 27.6,
+        "realized_return_pct": 27.6,
         "max_drawdown_pct": 23.44,
         "win_rate_pct": 33.33,
         "total_trades": 6,
         "avg_hold_bars": 310.0,
-        "sharpe_ratio": 1.075,
-        "buy_hold_return_pct": -62.11,
+        "sharpe_ratio": 1.073,
+        "buy_hold_return_pct": -62.29,
         "buy_hold_max_drawdown_pct": 69.49,
         "has_open_position": false
       }
     },
     "1y": {
-      "start": "2025-12-28T17:30:00+00:00",
-      "end": "2026-12-28T17:30:00+00:00",
+      "start": "2025-12-29T14:30:00+00:00",
+      "end": "2026-12-29T14:30:00+00:00",
       "performance": {
-        "total_return_pct": 51.09,
-        "realized_return_pct": 51.09,
+        "total_return_pct": 51.07,
+        "realized_return_pct": 51.07,
         "max_drawdown_pct": 24.14,
         "win_rate_pct": 33.33,
         "total_trades": 9,
         "avg_hold_bars": 390.9,
-        "sharpe_ratio": 1.071,
-        "buy_hold_return_pct": -60.22,
+        "sharpe_ratio": 1.073,
+        "buy_hold_return_pct": -60.6,
         "buy_hold_max_drawdown_pct": 73.52,
         "has_open_position": false
       }
     },
     "2y": {
-      "start": "2024-12-28T17:30:00+00:00",
-      "end": "2026-12-28T17:30:00+00:00",
+      "start": "2024-12-29T14:30:00+00:00",
+      "end": "2026-12-29T14:30:00+00:00",
       "performance": {
-        "total_return_pct": 16.24,
-        "realized_return_pct": 16.24,
+        "total_return_pct": 16.23,
+        "realized_return_pct": 16.23,
         "max_drawdown_pct": 38.85,
         "win_rate_pct": 27.78,
         "total_trades": 18,
         "avg_hold_bars": 401.3,
         "sharpe_ratio": 0.387,
-        "buy_hold_return_pct": -80.85,
+        "buy_hold_return_pct": -80.95,
         "buy_hold_max_drawdown_pct": 88.62,
         "has_open_position": false
       }
     },
     "3y": {
-      "start": "2023-12-28T17:30:00+00:00",
-      "end": "2026-12-28T17:30:00+00:00",
+      "start": "2023-12-29T14:30:00+00:00",
+      "end": "2026-12-29T14:30:00+00:00",
       "performance": {
-        "total_return_pct": 362.65,
-        "realized_return_pct": 362.65,
+        "total_return_pct": 380.89,
+        "realized_return_pct": 380.89,
         "max_drawdown_pct": 44.78,
         "win_rate_pct": 41.3,
         "total_trades": 46,
         "avg_hold_bars": 297.9,
-        "sharpe_ratio": 1.168,
-        "buy_hold_return_pct": -6.88,
+        "sharpe_ratio": 1.191,
+        "buy_hold_return_pct": -3.64,
         "buy_hold_max_drawdown_pct": 89.53,
         "has_open_position": false
       }
     },
     "5y": {
-      "start": "2021-12-28T17:30:00+00:00",
-      "end": "2026-12-28T17:30:00+00:00",
+      "start": "2021-12-29T14:30:00+00:00",
+      "end": "2026-12-29T14:30:00+00:00",
       "performance": {
-        "total_return_pct": 879.56,
-        "realized_return_pct": 879.56,
+        "total_return_pct": 879.88,
+        "realized_return_pct": 879.88,
         "max_drawdown_pct": 53.31,
         "win_rate_pct": 42.65,
         "total_trades": 68,
         "avg_hold_bars": 282.9,
         "sharpe_ratio": 1.102,
-        "buy_hold_return_pct": 10.84,
+        "buy_hold_return_pct": 12.16,
         "buy_hold_max_drawdown_pct": 89.53,
         "has_open_position": false
       }
@@ -907,54 +907,54 @@
         "symbol": "MSTR",
         "timeframe": "1H",
         "source": "canonical",
-        "rows": 12281,
+        "rows": 12285,
         "start": "2020-01-02T14:30:00+00:00",
-        "end": "2026-12-28T17:30:00+00:00"
+        "end": "2026-12-29T14:30:00+00:00"
       },
       {
         "key": "btc",
         "symbol": "BTC-USDT",
         "timeframe": "1H",
         "source": "canonical",
-        "rows": 61279,
+        "rows": 61301,
         "start": "2020-01-01T00:00:00+00:00",
-        "end": "2026-12-28T17:00:00+00:00"
+        "end": "2026-12-29T15:00:00+00:00"
       },
       {
         "key": "qqq",
         "symbol": "QQQ",
         "timeframe": "1H",
         "source": "canonical",
-        "rows": 28121,
+        "rows": 28125,
         "start": "2020-01-02T09:00:00+00:00",
-        "end": "2026-12-28T17:30:00+00:00"
+        "end": "2026-12-29T14:30:00+00:00"
       },
       {
         "key": "mstr_daily",
         "symbol": "MSTR",
         "timeframe": "1D",
         "source": "canonical",
-        "rows": 1744,
+        "rows": 1745,
         "start": "2020-01-02T00:00:00+00:00",
-        "end": "2026-12-24T00:00:00+00:00"
+        "end": "2026-12-28T00:00:00+00:00"
       },
       {
         "key": "btc_daily",
         "symbol": "BTC-USD",
         "timeframe": "1D",
         "source": "canonical",
-        "rows": 2554,
+        "rows": 2555,
         "start": "2020-01-01T00:00:00+00:00",
-        "end": "2026-12-27T16:00:00+00:00"
+        "end": "2026-12-28T16:00:00+00:00"
       },
       {
         "key": "qqq_daily",
         "symbol": "QQQ",
         "timeframe": "1D",
         "source": "canonical",
-        "rows": 3507,
+        "rows": 3508,
         "start": "2013-01-02T00:00:00+00:00",
-        "end": "2026-12-24T00:00:00+00:00"
+        "end": "2026-12-28T00:00:00+00:00"
       }
     ]
   }
