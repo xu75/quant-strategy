@@ -12,20 +12,20 @@
     "secondary_symbol": "SPY"
   },
   "performance": {
-    "total_return_pct": 443.9,
-    "realized_return_pct": 443.9,
+    "total_return_pct": 438.98,
+    "realized_return_pct": 438.98,
     "max_drawdown_pct": 28.65,
     "win_rate_pct": 62.07,
     "total_trades": 40,
     "avg_hold_bars": 94.8,
     "sharpe_ratio": 0.82,
-    "buy_hold_return_pct": 803.64,
+    "buy_hold_return_pct": 796.82,
     "buy_hold_max_drawdown_pct": 35.12,
     "has_open_position": true
   },
   "period": {
     "start": "2013-11-21T00:00:00+00:00",
-    "end": "2026-12-29T00:00:00+00:00"
+    "end": "2026-12-30T00:00:00+00:00"
   },
   "trades": [
     {
@@ -292,10 +292,10 @@
     {
       "entry_time": "2026-12-21T00:00:00+00:00",
       "entry_price": 731.34,
-      "exit_time": "2026-12-29T00:00:00+00:00",
-      "exit_price": 736.27,
-      "hold_bars": 5,
-      "pnl_pct": 0.57,
+      "exit_time": "2026-12-30T00:00:00+00:00",
+      "exit_price": 729.61,
+      "hold_bars": 6,
+      "pnl_pct": -0.34,
       "asset": "SPY",
       "status": "open"
     }
@@ -304,80 +304,80 @@
   "periods": {
     "since_launch": {
       "start": "2026-04-10T00:00:00+00:00",
-      "end": "2026-12-29T00:00:00+00:00",
+      "end": "2026-12-30T00:00:00+00:00",
       "performance": {
-        "total_return_pct": 9.91,
-        "realized_return_pct": 9.91,
+        "total_return_pct": 8.92,
+        "realized_return_pct": 8.92,
         "max_drawdown_pct": 17.6,
         "win_rate_pct": 50.0,
         "total_trades": 2,
         "avg_hold_bars": 75.0,
-        "sharpe_ratio": 0.718,
-        "buy_hold_return_pct": 10.42,
+        "sharpe_ratio": 0.657,
+        "buy_hold_return_pct": 9.58,
         "buy_hold_max_drawdown_pct": 19.9,
         "has_open_position": true
       }
     },
     "1y": {
-      "start": "2025-12-29T00:00:00+00:00",
-      "end": "2026-12-29T00:00:00+00:00",
+      "start": "2025-12-30T00:00:00+00:00",
+      "end": "2026-12-30T00:00:00+00:00",
       "performance": {
-        "total_return_pct": 2.97,
-        "realized_return_pct": 2.97,
+        "total_return_pct": 2.27,
+        "realized_return_pct": 2.27,
         "max_drawdown_pct": 17.6,
         "win_rate_pct": 33.33,
         "total_trades": 3,
         "avg_hold_bars": 126.0,
-        "sharpe_ratio": 0.245,
-        "buy_hold_return_pct": 8.81,
+        "sharpe_ratio": 0.212,
+        "buy_hold_return_pct": 8.24,
         "buy_hold_max_drawdown_pct": 19.9,
         "has_open_position": true
       }
     },
     "2y": {
-      "start": "2024-12-29T00:00:00+00:00",
-      "end": "2026-12-29T00:00:00+00:00",
+      "start": "2024-12-30T00:00:00+00:00",
+      "end": "2026-12-30T00:00:00+00:00",
       "performance": {
-        "total_return_pct": 22.8,
-        "realized_return_pct": 22.8,
+        "total_return_pct": 23.1,
+        "realized_return_pct": 23.1,
         "max_drawdown_pct": 17.6,
         "win_rate_pct": 50.0,
         "total_trades": 6,
         "avg_hold_bars": 76.3,
-        "sharpe_ratio": 0.659,
-        "buy_hold_return_pct": 29.94,
+        "sharpe_ratio": 0.667,
+        "buy_hold_return_pct": 30.69,
         "buy_hold_max_drawdown_pct": 22.77,
         "has_open_position": true
       }
     },
     "3y": {
-      "start": "2023-12-29T00:00:00+00:00",
-      "end": "2026-12-29T00:00:00+00:00",
+      "start": "2023-12-30T00:00:00+00:00",
+      "end": "2026-12-30T00:00:00+00:00",
       "performance": {
-        "total_return_pct": 49.66,
-        "realized_return_pct": 49.66,
+        "total_return_pct": 48.31,
+        "realized_return_pct": 48.31,
         "max_drawdown_pct": 17.6,
         "win_rate_pct": 55.56,
         "total_trades": 9,
         "avg_hold_bars": 95.3,
-        "sharpe_ratio": 0.846,
-        "buy_hold_return_pct": 67.02,
+        "sharpe_ratio": 0.828,
+        "buy_hold_return_pct": 65.76,
         "buy_hold_max_drawdown_pct": 22.77,
         "has_open_position": true
       }
     },
     "5y": {
-      "start": "2021-12-29T00:00:00+00:00",
-      "end": "2026-12-29T00:00:00+00:00",
+      "start": "2021-12-30T00:00:00+00:00",
+      "end": "2026-12-30T00:00:00+00:00",
       "performance": {
-        "total_return_pct": 81.72,
-        "realized_return_pct": 81.72,
+        "total_return_pct": 80.62,
+        "realized_return_pct": 80.62,
         "max_drawdown_pct": 17.6,
         "win_rate_pct": 50.0,
         "total_trades": 12,
         "avg_hold_bars": 81.8,
-        "sharpe_ratio": 0.841,
-        "buy_hold_return_pct": 72.78,
+        "sharpe_ratio": 0.833,
+        "buy_hold_return_pct": 71.99,
         "buy_hold_max_drawdown_pct": 34.83,
         "has_open_position": true
       }
@@ -393,18 +393,18 @@
         "symbol": "QQQ",
         "timeframe": "1D",
         "source": "canonical",
-        "rows": 3509,
+        "rows": 3510,
         "start": "2013-01-02T00:00:00+00:00",
-        "end": "2026-12-29T00:00:00+00:00"
+        "end": "2026-12-30T00:00:00+00:00"
       },
       {
         "key": "spy",
         "symbol": "SPY",
         "timeframe": "1D",
         "source": "canonical",
-        "rows": 7281,
+        "rows": 7282,
         "start": "1998-01-02T00:00:00+00:00",
-        "end": "2026-12-29T00:00:00+00:00"
+        "end": "2026-12-30T00:00:00+00:00"
       }
     ]
   }
