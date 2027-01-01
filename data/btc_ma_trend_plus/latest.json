@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:44:45.913381+00:00",
+  "updated_at": "2027-01-01T16:58:53.568465+00:00",
   "strategy": {
     "name": "TrendLock 40 Plus",
     "code": "btc_ma_trend_plus",
@@ -12,9 +12,9 @@
   },
   "current_signal": {
     "action": "hold",
-    "price": 49646.5,
-    "ma_value": 51108.15,
-    "timestamp": "2026-12-31T12:00:00+00:00",
+    "price": 49100.1,
+    "ma_value": 50836.85,
+    "timestamp": "2027-01-01T12:00:00+00:00",
     "hold_bars": 0,
     "reason": "No position, price below MA240"
   },
